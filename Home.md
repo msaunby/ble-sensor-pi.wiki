@@ -8,6 +8,8 @@ And some other info you might need is here -
 
 http://stackoverflow.com/questions/24853597/ble-gatttool-cannot-connect-even-though-device-is-discoverable-with-hcitool-lesc
 
+http://www.cnx-software.com/2013/07/21/texas-instruments-sensortag-unboxing-getting-started-with-bluetooth-low-energy-in-linux-with-a-raspberry-pi/
+
 As of May 2015 the latest Raspian image doesn't include Bluez Bluetooth tools, and doing 'sudo apt-get install bluez' will get you an old version that won't work with SensorTags, it might not work with any BLE devices.
 
 Fortunately building from the latest source code is straightforward. The following shows the commands you'll need to type; responses aren't shown.
@@ -22,5 +24,6 @@ Fortunately building from the latest source code is straightforward. The followi
     sudo cp attrib/gatttool /usr/local/bin/
 
 
+Note that TI's Beaglebone doesn't require building Bluez from sources.  See http://www.zephyr-labs.com/?p=87
 
  

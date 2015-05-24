@@ -26,4 +26,6 @@ Fortunately building from the latest source code is straightforward. The followi
 
 Note that TI's Beaglebone doesn't require building Bluez from sources.  See http://www.zephyr-labs.com/?p=87
 
+There's now a Python GATT interface - https://bitbucket.org/OscarAcena/pygattlib
+
  

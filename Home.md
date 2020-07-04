@@ -1,3 +1,5 @@
+## For a supported BLE (GATT) library see https://pypi.org/project/pygatt/
+
 There are a couple of blog posts about this project.
 
 http://mike.saunby.net/2014/04/sensortag-and-raspberry-pi-revisted.html
